@@ -1,0 +1,14 @@
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Office temporary files
+~$*
+
+# Secrets
+.env
+.env.*
+!.env.example
